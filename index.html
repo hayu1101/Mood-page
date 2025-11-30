@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Islamic Companion Mood</title>
+    <link rel="stylesheet" href="mood.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>How Are You Feeling Today?</h1>
+        <p>Select your mood to receive personalized Quranic guidance</p>
+      </header>
+
+      <section class="mood-selection" id="moodSection">
+        <h2 class="section-title" id="sectionTitle">
+          Choose Your Current Emotion
+        </h2>
+        <div class="mood-grid" id="moodGrid"></div>
+      </section>
+
+      <div class="verse-display" id="verseDisplay">
+        <p class="verse-arabic" id="verseArabic"></p>
+        <p class="verse-translation" id="verseTranslation"></p>
+        <p class="verse-reference" id="verseReference"></p>
+      </div>
+
+      <div class="action-buttons" id="actionButtons">
+        <button class="btn btn-primary" id="saveFavoriteBtn">
+          <i class="fas fa-star"></i> Save to Favorites
+        </button>
+        <button class="btn btn-secondary" id="shareVerseBtn">
+          <i class="fas fa-share-alt"></i> Share
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="saveModal">
+      <div class="modal">
+        <div class="modal-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3 class="modal-title">Saved to Favorites!</h3>
+        <p class="modal-message" id="saveModalMessage">
+          Your selected verse has been saved to your favorites collection.
+        </p>
+        <div class="modal-actions">
+          <button class="modal-btn modal-btn-primary" id="modalOkBtn">
+            OK
+          </button>
+          <button
+            class="modal-btn modal-btn-primary"
+            id="modalViewFavoritesBtn"
+          >
+            View Favorites
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-overlay" id="errorModal">
+      <div class="modal">
+        <div class="modal-icon">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <h3 class="modal-title">Please Select a Mood</h3>
+        <p class="modal-message">
+          You need to select a mood first before using this feature.
+        </p>
+        <div class="modal-actions">
+          <button class="modal-btn modal-btn-primary" id="errorModalOkBtn">
+            OK
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="mood.js"></script>
+  </body>
+</html>
